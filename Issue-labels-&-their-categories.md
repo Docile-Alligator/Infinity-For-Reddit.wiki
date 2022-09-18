@@ -8,8 +8,6 @@ Issues are categorised along the following lines. If you create a new label, ple
   - question (`#007FFF`)
   - support (`#007FFF`)
   - will close on merge (`#7BF532`)
-  - database (`#23A182`)
-  - localization/translation (`#BEDAE1`)
 - priority
   - low (`#7CFB2F`)
   - high (`#D9774B`)
@@ -20,18 +18,28 @@ Issues are categorised along the following lines. If you create a new label, ple
   - privacy
   - device/rom specific
   - build
+  - codehealth
+  - fonts
+  - input
+  - localization/translation
+  - performance
+  - settingsUI
+  - theming
+  - database
 - functionality (`#25365A`)
   - notification
   - moderator
   - offline cache
-  - markdown
+  - rendering
 - needs (`#5F1984`)
   - more info
   - decision
-  - mock-up or user story
+  - mock-up
+  - user story
   - upstream fix
   - good first issue
   - awaiting reply
+  - repro
 - close reason (`#CDD9E4`)
   - won't fix
   - no reply
