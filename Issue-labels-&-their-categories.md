@@ -1,6 +1,6 @@
 Issues are categorised along the following lines. If you create a new label, please update this documentation.
 
-- type
+- issue
   - possible bug (`#DF440C`)
   - confirmed bug (`#CF1800`)
   - enhancement (`#0A9DFF`)
@@ -15,6 +15,7 @@ Issues are categorised along the following lines. If you create a new label, ple
 - area (`#121921`)
   - accessibility
   - project issue
+  - meta
   - privacy
   - device/rom specific
   - build
@@ -26,6 +27,7 @@ Issues are categorised along the following lines. If you create a new label, ple
   - settingsUI
   - theming
   - database
+  - UX
 - functionality (`#25365A`)
   - notification
   - moderator
@@ -45,3 +47,6 @@ Issues are categorised along the following lines. If you create a new label, ple
   - no reply
   - duplicate
   - not reproducible
+- severity (`#B60205`)
+  - crash
+  - dataloss
